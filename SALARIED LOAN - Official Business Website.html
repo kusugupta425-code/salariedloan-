@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SALARIED LOAN | Fast, Transparent Loan Solutions for Salaried Professionals</title>
+  <meta name="description" content="SALARIED LOAN (salariedloan.shop) offers transparent loan consultation, eligibility assessment, and documentation assistance tailored for salaried professionals across India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0F2C59',
+              navyDark: '#0B1F3A',
+              navyLight: '#1A3F7A',
+              emerald: '#059669',
+              emeraldDark: '#047857',
+              emeraldLight: '#ECFDF5',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: #1E293B;
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+
+    /* Page switching */
+    .page-section {
+      display: none;
+      animation: fadeIn 0.25s ease-out;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Navigation active states */
+    .nav-link {
+      position: relative;
+      transition: color 0.15s ease;
+    }
+
+    .nav-link.active {
+      color: #0F2C59;
+      font-weight: 600;
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      left: 0.5rem;
+      right: 0.5rem;
+      bottom: -0.25rem;
+      height: 2px;
+      background-color: #059669;
+      border-radius: 9999px;
+    }
+
+    .mobile-nav-link.active {
+      background-color: #F1F5F9;
+      color: #0F2C59;
+      font-weight: 600;
+      border-left: 3px solid #059669;
+    }
+
+    /* Custom Range Sliders for EMI Calculator */
+    input[type="range"].emi-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 9999px;
+      background: #E2E8F0;
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].emi-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #0F2C59;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 44, 89, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    input[type="range"].emi-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.1);
+      background: #059669;
+    }
+
+    input[type="range"].emi-slider::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #0F2C59;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 44, 89, 0.35);
+      cursor: pointer;
+    }
+
+    /* FAQ Accordion */
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease-out;
+    }
+
+    .faq-item.open .faq-content {
+      max-height: 300px;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Legal document prose */
+    .legal-prose h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #0F2C59;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .legal-prose p {
+      color: #475569;
+      line-height: 1.75;
+      margin-bottom: 0.85rem;
+      font-size: 0.96rem;
+    }
+
+    .legal-prose ul {
+      list-style-type: disc;
+      padding-left: 1.5rem;
+      margin-bottom: 1rem;
+      color: #475569;
+      font-size: 0.96rem;
+      line-height: 1.7;
+    }
+
+    .legal-prose li {
+      margin-bottom: 0.4rem;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white text-slate-800">
+
+  <!-- ==================== STICKY TOP HEADER ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-2.5 nav-trigger group" data-page="home">
+          <div class="w-10 h-10 rounded-xl bg-brand-navy flex items-center justify-center shadow-sm group-hover:bg-brand-navyLight transition-colors">
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z" />
+              <path d="M9 12l2 2 4-4" stroke="#34D399" stroke-width="2.4" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-lg tracking-tight text-brand-navy leading-none">SALARIED LOAN</span>
+            <span class="text-[11px] font-medium text-slate-500 mt-0.5">salariedloan.shop</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Main Navigation" class="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-600">
+          <a href="#home" class="nav-link nav-trigger px-3 py-2 hover:text-brand-navy active" data-page="home">Home</a>
+          <a href="#about" class="nav-link nav-trigger px-3 py-2 hover:text-brand-navy" data-page="about">About Us</a>
+          <a href="#services" class="nav-link nav-trigger px-3 py-2 hover:text-brand-navy" data-page="services">Services</a>
+          <a href="#contact" class="nav-link nav-trigger px-3 py-2 hover:text-brand-navy" data-page="contact">Contact Us</a>
+          <a href="#privacy" class="nav-link nav-trigger px-3 py-2 hover:text-brand-navy" data-page="privacy">Privacy Policy</a>
+          <a href="#terms" class="nav-link nav-trigger px-3 py-2 hover:text-brand-navy" data-page="terms">Terms &amp; Conditions</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-1.5 bg-brand-emerald hover:bg-brand-emeraldDark text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-all nav-trigger" data-page="contact">
+            Apply Now
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+            class="lg:hidden p-2.5 rounded-lg border border-slate-200 text-brand-navy hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-brand-navy"
+          >
+            <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <nav id="mobileMenu" aria-label="Mobile Navigation" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-lg">
+      <div class="px-4 py-3 space-y-1">
+        <a href="#home" class="mobile-nav-link nav-trigger block px-3 py-2.5 rounded-lg text-sm text-slate-700 active" data-page="home">Home</a>
+        <a href="#about" class="mobile-nav-link nav-trigger block px-3 py-2.5 rounded-lg text-sm text-slate-700" data-page="about">About Us</a>
+        <a href="#services" class="mobile-nav-link nav-trigger block px-3 py-2.5 rounded-lg text-sm text-slate-700" data-page="services">Services</a>
+        <a href="#contact" class="mobile-nav-link nav-trigger block px-3 py-2.5 rounded-lg text-sm text-slate-700" data-page="contact">Contact Us</a>
+        <a href="#privacy" class="mobile-nav-link nav-trigger block px-3 py-2.5 rounded-lg text-sm text-slate-700" data-page="privacy">Privacy Policy</a>
+        <a href="#terms" class="mobile-nav-link nav-trigger block px-3 py-2.5 rounded-lg text-sm text-slate-700" data-page="terms">Terms &amp; Conditions</a>
+        <div class="pt-2">
+          <a href="#contact" class="nav-trigger block w-full text-center bg-brand-emerald hover:bg-brand-emeraldDark text-white text-sm font-semibold px-4 py-2.5 rounded-lg" data-page="contact">
+            Apply Now
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-grow">
+
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <section id="page-home" class="page-section active">
+
+      <!-- Split Hero Section -->
+      <div class="bg-gradient-to-b from-slate-50 via-white to-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Column: Hero Copy -->
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-emeraldLight border border-emerald-200 text-brand-emeraldDark text-xs font-semibold">
+                <span class="w-2 h-2 rounded-full bg-brand-emerald"></span>
+                Trusted Loan Assistance for Salaried Professionals
+              </div>
+
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy tracking-tight leading-[1.15]">
+                Fast, Transparent Loan Solutions for Salaried Individuals
+              </h1>
+
+              <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+                Navigate personal loans, balance transfers, and debt consolidation with complete clarity. We provide dedicated loan consultation, eligibility guidance, and hassle-free documentation support across India.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                <a href="#contact" class="nav-trigger inline-flex items-center justify-center gap-2 bg-brand-navy hover:bg-brand-navyLight text-white font-semibold px-6 py-3.5 rounded-xl shadow-md shadow-brand-navy/15 transition-all text-sm sm:text-base" data-page="contact">
+                  Check Eligibility
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+                <a href="#services" class="nav-trigger inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-brand-navy border border-slate-300 font-semibold px-6 py-3.5 rounded-xl transition-all text-sm sm:text-base" data-page="services">
+                  Explore Services
+                </a>
+              </div>
+
+              <!-- 3 Quick Trust Badges -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-slate-200/80">
+                <div class="flex items-center gap-2 text-sm text-slate-700 font-medium">
+                  <svg class="w-5 h-5 text-brand-emerald shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span>100% Transparent Process</span>
+                </div>
+                <div class="flex items-center gap-2 text-sm text-slate-700 font-medium">
+                  <svg class="w-5 h-5 text-brand-emerald shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                  <span>Quick Turnaround</span>
+                </div>
+                <div class="flex items-center gap-2 text-sm text-slate-700 font-medium">
+                  <svg class="w-5 h-5 text-brand-emerald shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span>Dedicated Support</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Interactive Live EMI Calculator -->
+            <div class="lg:col-span-6">
+              <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xl shadow-slate-200/60 p-6 sm:p-8">
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-slate-100">
+                  <div>
+                    <h2 class="text-lg sm:text-xl font-bold text-brand-navy">Live EMI Calculator</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Estimate your monthly salaried loan repayment</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-md bg-slate-100 text-brand-navy text-xs font-semibold">INR (₹)</span>
+                </div>
+
+                <!-- Sliders -->
+                <div class="space-y-5">
+                  <!-- Loan Amount -->
+                  <div>
+                    <div class="flex items-center justify-between mb-2">
+                      <label for="emiAmount" class="text-sm font-medium text-slate-700">Loan Amount</label>
+                      <span id="emiAmountDisplay" class="text-sm font-bold text-brand-navy bg-slate-100 px-3 py-1 rounded-lg">₹5,00,000</span>
+                    </div>
+                    <input type="range" id="emiAmount" min="50000" max="2500000" step="25000" value="500000" class="emi-slider" />
+                    <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                      <span>₹50,000</span>
+                      <span>₹25,00,000</span>
+                    </div>
+                  </div>
+
+                  <!-- Interest Rate -->
+                  <div>
+                    <div class="flex items-center justify-between mb-2">
+                      <label for="emiRate" class="text-sm font-medium text-slate-700">Interest Rate (p.a.)</label>
+                      <span id="emiRateDisplay" class="text-sm font-bold text-brand-navy bg-slate-100 px-3 py-1 rounded-lg">12.0%</span>
+                    </div>
+                    <input type="range" id="emiRate" min="10.5" max="24" step="0.5" value="12" class="emi-slider" />
+                    <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                      <span>10.5%</span>
+                      <span>24.0%</span>
+                    </div>
+                  </div>
+
+                  <!-- Tenure -->
+                  <div>
+                    <div class="flex items-center justify-between mb-2">
+                      <label for="emiTenure" class="text-sm font-medium text-slate-700">Loan Tenure</label>
+                      <span id="emiTenureDisplay" class="text-sm font-bold text-brand-navy bg-slate-100 px-3 py-1 rounded-lg">36 Months</span>
+                    </div>
+                    <input type="range" id="emiTenure" min="6" max="60" step="6" value="36" class="emi-slider" />
+                    <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                      <span>6 Months</span>
+                      <span>60 Months</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Dynamic Results Box -->
+                <div class="mt-6 rounded-xl bg-brand-navy text-white p-5">
+                  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 border-b border-white/15">
+                    <span class="text-xs uppercase tracking-wider text-slate-300 font-semibold">Estimated Monthly EMI</span>
+                    <span id="emiMonthlyResult" class="text-2xl sm:text-3xl font-extrabold text-emerald-400">₹16,607</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-3 pt-4 text-center sm:text-left">
+                    <div>
+                      <p class="text-[11px] text-slate-300">Principal Amount</p>
+                      <p id="emiPrincipalResult" class="text-xs sm:text-sm font-bold mt-0.5">₹5,00,000</p>
+                    </div>
+                    <div>
+                      <p class="text-[11px] text-slate-300">Total Interest</p>
+                      <p id="emiInterestResult" class="text-xs sm:text-sm font-bold mt-0.5">₹97,858</p>
+                    </div>
+                    <div>
+                      <p class="text-[11px] text-slate-300">Total Payable</p>
+                      <p id="emiTotalResult" class="text-xs sm:text-sm font-bold mt-0.5">₹5,97,858</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <p class="text-[11px] text-slate-500">Indicative calculation for planning purposes.</p>
+                  <a href="#contact" class="nav-trigger text-xs font-semibold text-brand-emerald hover:text-brand-emeraldDark whitespace-nowrap" data-page="contact">
+                    Get Personalized Quote &rarr;
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Choose SALARIED LOAN -->
+      <section class="py-16 lg:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Why Choose Us</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-2">Built Around the Needs of Salaried Employees</h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base">
+              We simplify every step of the loan consultation journey so you can make confident, well-informed financial decisions.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1 -->
+            <div class="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+              <div class="w-12 h-12 rounded-xl bg-brand-navy/5 text-brand-navy flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-2">Tailored for Salaried Employees</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Guidance specifically designed around monthly salary structures, employer categories, and repayment comfort.
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+              <div class="w-12 h-12 rounded-xl bg-brand-emeraldLight text-brand-emerald flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-2">Minimal Paperwork Guidance</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Clear document checklists upfront so your application is well-prepared without unnecessary back-and-forth.
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+              <div class="w-12 h-12 rounded-xl bg-brand-navy/5 text-brand-navy flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-2">Quick Eligibility Assessment</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Prompt advisor callbacks to evaluate your profile and help you understand suitable options quickly.
+              </p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+              <div class="w-12 h-12 rounded-xl bg-brand-emeraldLight text-brand-emerald flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                </svg>
+              </div>
+              <h3 class="text-base font-bold text-brand-navy mb-2">Complete Privacy &amp; Security</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Your personal inquiry details are handled with strict confidentiality and never sold to unauthorized parties.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Overview -->
+      <section class="py-16 lg:py-20 bg-slate-50 border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div class="max-w-2xl">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Our Solutions</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-2">Comprehensive Loan Consultation Services</h2>
+              <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                Whether you need urgent funds, want to lower existing EMIs, or plan a major milestone, we guide you at every step.
+              </p>
+            </div>
+            <a href="#services" class="nav-trigger inline-flex items-center gap-1.5 text-sm font-semibold text-brand-navy hover:text-brand-emerald transition-colors" data-page="services">
+              View All Services
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center font-bold text-sm mb-4">01</div>
+                <h3 class="text-lg font-bold text-brand-navy mb-2">Personal Loan Assistance</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                  End-to-end consultation for unsecured personal loans covering medical needs, weddings, travel, or home upgrades.
+                </p>
+              </div>
+              <a href="#services" class="nav-trigger text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark inline-flex items-center gap-1" data-page="services">
+                Learn more &rarr;
+              </a>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center font-bold text-sm mb-4">02</div>
+                <h3 class="text-lg font-bold text-brand-navy mb-2">Salary Advance Guidance</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                  Short-term financial assistance guidance to help salaried professionals bridge unexpected month-end cash-flow gaps.
+                </p>
+              </div>
+              <a href="#services" class="nav-trigger text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark inline-flex items-center gap-1" data-page="services">
+                Learn more &rarr;
+              </a>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center font-bold text-sm mb-4">03</div>
+                <h3 class="text-lg font-bold text-brand-navy mb-2">Debt Consolidation</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                  Structured planning to combine multiple high-interest credit card dues or small loans into one manageable monthly EMI.
+                </p>
+              </div>
+              <a href="#services" class="nav-trigger text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark inline-flex items-center gap-1" data-page="services">
+                Learn more &rarr;
+              </a>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-brand-navy text-white flex items-center justify-center font-bold text-sm mb-4">04</div>
+                <h3 class="text-lg font-bold text-brand-navy mb-2">Balance Transfer Support</h3>
+                <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                  Assistance in evaluating lower interest rate options to transfer your existing personal loan and reduce total interest outflow.
+                </p>
+              </div>
+              <a href="#services" class="nav-trigger text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark inline-flex items-center gap-1" data-page="services">
+                Learn more &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works (3-Step Visual Process) -->
+      <section class="py-16 lg:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Simple 3-Step Process</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-2">How SALARIED LOAN Works</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+            <!-- Step 1 -->
+            <div class="relative bg-slate-50 rounded-2xl p-7 border border-slate-200/80">
+              <span class="inline-block text-3xl font-extrabold text-brand-emerald/25 font-display mb-3">01</span>
+              <h3 class="text-lg font-bold text-brand-navy mb-2">Submit Inquiry</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Share your basic contact details, monthly salary bracket, and loan requirement through our quick online consultation form.
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="relative bg-slate-50 rounded-2xl p-7 border border-slate-200/80">
+              <span class="inline-block text-3xl font-extrabold text-brand-emerald/25 font-display mb-3">02</span>
+              <h3 class="text-lg font-bold text-brand-navy mb-2">Eligibility &amp; Document Review</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Our dedicated advisor connects with you to review your eligibility profile and walk you through the required KYC and salary documents.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="relative bg-slate-50 rounded-2xl p-7 border border-slate-200/80">
+              <span class="inline-block text-3xl font-extrabold text-brand-emerald/25 font-display mb-3">03</span>
+              <h3 class="text-lg font-bold text-brand-navy mb-2">Fast Processing Support</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                We assist you with smooth application coordination and follow-up support so your loan journey remains clear and stress-free.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive FAQ Accordion -->
+      <section class="py-16 lg:py-20 bg-slate-50 border-t border-slate-200/70">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-10">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Frequently Asked Questions</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-2">Common Questions from Salaried Borrowers</h2>
+          </div>
+
+          <div class="space-y-3" id="faqAccordion">
+            <!-- FAQ 1 -->
+            <div class="faq-item open bg-white rounded-xl border border-slate-200/90 shadow-sm">
+              <button type="button" class="faq-toggle w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-brand-navy text-sm sm:text-base">
+                <span>What is the minimum monthly salary required to apply?</span>
+                <svg class="faq-chevron w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="faq-content px-6">
+                <p class="pb-4 text-sm text-slate-600 leading-relaxed">
+                  Generally, salaried individuals earning a net monthly salary of ₹15,000 or more (credited directly to a bank account) with at least 6 months of work experience can explore loan options. Exact criteria vary depending on city, employer profile, and existing obligations.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item bg-white rounded-xl border border-slate-200/90 shadow-sm">
+              <button type="button" class="faq-toggle w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-brand-navy text-sm sm:text-base">
+                <span>Which documents are typically needed for salaried loan processing?</span>
+                <svg class="faq-chevron w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="faq-content px-6">
+                <p class="pb-4 text-sm text-slate-600 leading-relaxed">
+                  Standard requirements include KYC documents (PAN Card and Aadhaar Card), the latest 3 months' salary slips, 3 to 6 months' salary account bank statements, and basic employment proof such as an official email ID or employee ID card.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item bg-white rounded-xl border border-slate-200/90 shadow-sm">
+              <button type="button" class="faq-toggle w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-brand-navy text-sm sm:text-base">
+                <span>How long does the consultation and eligibility assessment take?</span>
+                <svg class="faq-chevron w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="faq-content px-6">
+                <p class="pb-4 text-sm text-slate-600 leading-relaxed">
+                  Once you submit an inquiry, our advisors typically reach out within a few business hours (Monday to Saturday, 10:00 AM – 7:00 PM IST) to discuss your profile and guide you on the fastest next steps.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item bg-white rounded-xl border border-slate-200/90 shadow-sm">
+              <button type="button" class="faq-toggle w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-brand-navy text-sm sm:text-base">
+                <span>What repayment tenure options are available?</span>
+                <svg class="faq-chevron w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="faq-content px-6">
+                <p class="pb-4 text-sm text-slate-600 leading-relaxed">
+                  Depending on the loan product and your eligibility, flexible repayment tenures generally range from 6 months up to 60 months (5 years). You can use our Live EMI Calculator above to compare different tenures.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="faq-item bg-white rounded-xl border border-slate-200/90 shadow-sm">
+              <button type="button" class="faq-toggle w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-brand-navy text-sm sm:text-base">
+                <span>Is my personal information kept private and secure?</span>
+                <svg class="faq-chevron w-5 h-5 text-slate-400 transition-transform duration-200 shrink-0 ml-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="faq-content px-6">
+                <p class="pb-4 text-sm text-slate-600 leading-relaxed">
+                  Yes. We strictly follow our Privacy Policy. Your contact details are used solely to respond to your loan consultation request, and we never sell or rent your data to unauthorized third-party marketers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA Banner -->
+      <section class="py-14 bg-brand-navy">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Need Financial Assistance? Talk to Our Advisors Today</h2>
+          <p class="text-slate-300 mt-3 max-w-2xl mx-auto text-sm sm:text-base">
+            Get clear, honest guidance tailored to your monthly salary and financial goals. No hidden surprises.
+          </p>
+          <div class="mt-7 flex flex-wrap justify-center gap-4">
+            <a href="#contact" class="nav-trigger bg-brand-emerald hover:bg-brand-emeraldDark text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg transition-all text-sm sm:text-base" data-page="contact">
+              Request Free Consultation
+            </a>
+            <a href="tel:+917669808439" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold px-7 py-3.5 rounded-xl transition-all text-sm sm:text-base">
+              Call +91 7669808439
+            </a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== PAGE 2: ABOUT US ==================== -->
+    <section id="page-about" class="page-section">
+      <!-- Header Banner -->
+      <div class="bg-brand-navy text-white py-14 lg:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">About SALARIED LOAN</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold mt-2">Empowering Salaried Professionals with Clear Financial Guidance</h1>
+          <p class="text-slate-300 mt-3 max-w-2xl text-sm sm:text-base leading-relaxed">
+            Established in March 2025 in Karol Bagh, Delhi, SALARIED LOAN is dedicated to simplifying loan consultation and documentation assistance for salaried employees across India.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-18 space-y-16">
+        <!-- Story -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7 space-y-4">
+            <h2 class="text-2xl font-extrabold text-brand-navy">Our Story</h2>
+            <p class="text-slate-600 leading-relaxed">
+              Finding the right loan as a salaried professional often involves confusing jargon, unclear eligibility rules, and repetitive paperwork. <strong>SALARIED LOAN</strong> (operating online at <strong>salariedloan.shop</strong>) was founded on <strong>March 21, 2025</strong> in Karol Bagh, South Delhi with a single purpose: to make loan consultation straightforward, transparent, and respectful of your time.
+            </p>
+            <p class="text-slate-600 leading-relaxed">
+              Whether you are planning for a family milestone, managing an unexpected medical expense, or consolidating existing credit card balances into a lower monthly EMI, our team helps you understand your options clearly and organize your documentation properly from day one.
+            </p>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <h3 class="text-base font-bold text-brand-navy mb-2">Our Mission</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                To deliver honest, responsive, and easy-to-understand loan consultancy services that help salaried individuals borrow responsibly and confidently.
+              </p>
+            </div>
+            <div class="p-6 rounded-2xl bg-brand-emeraldLight border border-emerald-200/80">
+              <h3 class="text-base font-bold text-brand-navy mb-2">Our Vision</h3>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                To become a trusted financial assistance partner for India's salaried workforce by upholding transparency, speed, and customer privacy at every step.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Core Values -->
+        <div>
+          <h2 class="text-2xl font-extrabold text-brand-navy mb-6">Our Core Values</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="p-6 rounded-2xl border border-slate-200/80 bg-white shadow-sm">
+              <h3 class="font-bold text-brand-navy mb-2">Transparency First</h3>
+              <p class="text-sm text-slate-600">Clear explanations of processes, timelines, and documentation requirements with zero misleading promises.</p>
+            </div>
+            <div class="p-6 rounded-2xl border border-slate-200/80 bg-white shadow-sm">
+              <h3 class="font-bold text-brand-navy mb-2">Customer-Centricity</h3>
+              <p class="text-sm text-slate-600">Every salaried profile is unique; we listen to your goals before suggesting suitable loan pathways.</p>
+            </div>
+            <div class="p-6 rounded-2xl border border-slate-200/80 bg-white shadow-sm">
+              <h3 class="font-bold text-brand-navy mb-2">Data Privacy</h3>
+              <p class="text-sm text-slate-600">Strict respect for your personal information, ensuring safe communication and zero spam.</p>
+            </div>
+            <div class="p-6 rounded-2xl border border-slate-200/80 bg-white shadow-sm">
+              <h3 class="font-bold text-brand-navy mb-2">Timely Support</h3>
+              <p class="text-sm text-slate-600">Prompt responses over phone and email so urgent financial needs are addressed without delay.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Corporate & Registration Details -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-6 sm:p-8">
+          <div class="mb-6">
+            <h2 class="text-xl font-extrabold text-brand-navy">Corporate &amp; Registration Details</h2>
+            <p class="text-sm text-slate-500 mt-1">Official entity information for SALARIED LOAN</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Legal Entity Name</p>
+              <p class="font-bold text-brand-navy mt-1">SALARIED LOAN</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Official Website</p>
+              <p class="font-bold text-brand-navy mt-1">salariedloan.shop</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Udyam Registration Number</p>
+              <p class="font-bold text-brand-navy mt-1">UDYAM-DL-08-0124577</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Commencement Date</p>
+              <p class="font-semibold text-slate-800 mt-1">21 March 2025</p>
+            </div>
+            <div class="md:col-span-2">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Registered Office Address</p>
+              <p class="font-semibold text-slate-800 mt-1">No. 2109, Ground Floor, Bansdhu Gupta Road, Karol Bagh, South, Delhi - 110005</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: SERVICES ==================== -->
+    <section id="page-services" class="page-section">
+      <!-- Header Banner -->
+      <div class="bg-brand-navy text-white py-14 lg:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Our Services</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold mt-2">Loan Consultation Services for Salaried Professionals</h1>
+          <p class="text-slate-300 mt-3 max-w-2xl text-sm sm:text-base leading-relaxed">
+            Explore our core financial assistance and documentation support offerings tailored to help you secure the right loan solution.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-18 space-y-16">
+        <!-- 4 Detailed Services -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Service 1 -->
+          <div class="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy/5 text-brand-navy flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold text-brand-navy mb-2">Personal Loan Consultation</h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Unsecured personal loans offer complete flexibility for weddings, home renovation, education, or travel. We assist you in assessing your borrowing capacity, comparing tenure structures, and preparing a complete application file.
+            </p>
+            <ul class="space-y-1.5 text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Loan amounts typically from ₹50,000 to ₹25,00,000</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Flexible repayment tenures of 12 to 60 months</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> No collateral or security required</li>
+            </ul>
+            <a href="#contact" class="nav-trigger inline-flex items-center gap-1.5 text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark" data-page="contact">
+              Check Personal Loan Eligibility &rarr;
+            </a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 rounded-xl bg-brand-emeraldLight text-brand-emerald flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold text-brand-navy mb-2">Instant Emergency Loan Guidance</h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Unexpected medical bills or urgent family commitments require quick clarity. Our advisors help salaried professionals identify fast-processing short-term loan options with minimal documentation friction.
+            </p>
+            <ul class="space-y-1.5 text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Streamlined digital document checklist</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Priority advisor callback during working hours</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Short-to-medium repayment options</li>
+            </ul>
+            <a href="#contact" class="nav-trigger inline-flex items-center gap-1.5 text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark" data-page="contact">
+              Request Quick Assistance &rarr;
+            </a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 rounded-xl bg-brand-navy/5 text-brand-navy flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold text-brand-navy mb-2">Loan Balance Transfer</h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Paying a high interest rate on an existing personal loan? We help you evaluate balance transfer possibilities so you can potentially reduce your monthly EMI burden or avail a top-up amount.
+            </p>
+            <ul class="space-y-1.5 text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Clear comparison of current vs. potential EMI savings</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Foreclosure &amp; transfer paperwork guidance</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Optional top-up eligibility review</li>
+            </ul>
+            <a href="#contact" class="nav-trigger inline-flex items-center gap-1.5 text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark" data-page="contact">
+              Explore Balance Transfer &rarr;
+            </a>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="p-7 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 rounded-xl bg-brand-emeraldLight text-brand-emerald flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold text-brand-navy mb-2">Debt Consolidation Planning</h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Juggling multiple credit card bills and small EMIs can strain your monthly budget. We guide you on consolidating high-cost obligations into a single, predictable monthly repayment schedule.
+            </p>
+            <ul class="space-y-1.5 text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Single monthly EMI for easier cash-flow tracking</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Structured plan to reduce credit utilization</li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">&#10003;</span> Personalized advisor walkthrough</li>
+            </ul>
+            <a href="#contact" class="nav-trigger inline-flex items-center gap-1.5 text-sm font-semibold text-brand-emerald hover:text-brand-emeraldDark" data-page="contact">
+              Plan Debt Consolidation &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Basic Eligibility & Documents Checklist -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-6 sm:p-10">
+          <div class="max-w-2xl mb-8">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Preparation Guide</span>
+            <h2 class="text-2xl font-extrabold text-brand-navy mt-1">Basic Eligibility &amp; Documents Checklist</h2>
+            <p class="text-sm text-slate-600 mt-2">
+              Keep these standard criteria and documents in mind before applying for a salaried loan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-xl p-6 border border-slate-200/80">
+              <h3 class="text-base font-bold text-brand-navy mb-4 flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-navy"></span>
+                General Eligibility Criteria
+              </h3>
+              <ul class="space-y-3 text-sm text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Employment Type:</strong> Salaried individual employed with a private, public, or government organization.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Age Requirement:</strong> Between 21 years and 58 years at the time of application.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Monthly Income:</strong> Regular monthly salary credited directly to a bank account (typically ₹15,000+ net).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Work Experience:</strong> Minimum 6 months of total employment stability.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 border border-slate-200/80">
+              <h3 class="text-base font-bold text-brand-navy mb-4 flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-emerald"></span>
+                Commonly Required Documents
+              </h3>
+              <ul class="space-y-3 text-sm text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>KYC Documents:</strong> Valid PAN Card and Aadhaar Card (or Passport / Voter ID for address proof).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Income Proof:</strong> Latest 3 months' official salary slips.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Bank Statements:</strong> Latest 3 to 6 months' salary account bank statement showing regular salary credits.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-brand-emerald font-bold mt-0.5">&#10003;</span>
+                  <span><strong>Employment Proof:</strong> Company ID card or official work email verification.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: PRIVACY POLICY ==================== -->
+    <section id="page-privacy" class="page-section">
+      <div class="bg-slate-50 border-b border-slate-200 py-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Legal Documentation</span>
+          <h1 class="text-3xl font-extrabold text-brand-navy mt-1">Privacy Policy</h1>
+          <p class="text-sm text-slate-500 mt-2">
+            <strong>Effective Date:</strong> March 21, 2025 &nbsp;|&nbsp; <strong>Last Updated:</strong> December 18, 2026
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 legal-prose">
+        <p>
+          <strong>SALARIED LOAN</strong> ("we", "our", or "us"), operating the website <strong>salariedloan.shop</strong>, respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy outlines how we collect, use, safeguard, and handle your information when you visit our website or request our loan consultation services.
+        </p>
+
+        <h2>1. Information We Collect</h2>
+        <p>When you voluntarily submit an inquiry or contact us through our website, phone, or email, we may collect the following basic information:</p>
+        <ul>
+          <li><strong>Contact Information:</strong> Your full name, mobile phone number, and email address.</li>
+          <li><strong>Consultation Preferences:</strong> Your monthly net salary bracket, the loan consultation service you are interested in, and any message you choose to share.</li>
+          <li><strong>Technical Information:</strong> Standard browser type, device information, and general usage data collected automatically to maintain website functionality and security.</li>
+        </ul>
+
+        <h2>2. How We Use Your Information</h2>
+        <p>We use the information you provide strictly for legitimate business and customer support purposes, including:</p>
+        <ul>
+          <li>Responding to your loan consultation requests and answering your questions.</li>
+          <li>Assessing general eligibility preferences and providing relevant documentation checklists.</li>
+          <li>Communicating with you via phone, email, or WhatsApp regarding your active inquiry.</li>
+          <li>Improving our website experience and maintaining compliance with applicable Indian laws.</li>
+        </ul>
+
+        <h2>3. Data Protection &amp; Security</h2>
+        <p>
+          We implement reasonable administrative, technical, and organizational safeguards to protect your personal details against unauthorized access, misuse, alteration, or disclosure. Access to inquiry records is restricted solely to authorized personnel who require the information to assist you.
+        </p>
+
+        <h2>4. Information Sharing</h2>
+        <p>
+          We do <strong>not</strong> sell, rent, or trade your personal information to third-party marketers or data brokers. We only share information when you explicitly authorize us to do so for processing a specific request, or when required to comply with applicable Indian legal obligations, court orders, or regulatory authorities.
+        </p>
+
+        <h2>5. Cookies &amp; Analytics</h2>
+        <p>
+          Our website may use essential cookies and standard analytics tools to ensure smooth navigation, remember basic preferences, and understand general site performance. You can control or disable cookies at any time through your web browser settings.
+        </p>
+
+        <h2>6. Your Privacy Rights</h2>
+        <p>You have the right to:</p>
+        <ul>
+          <li>Request access to the personal contact details we hold about you.</li>
+          <li>Request correction of any inaccurate or outdated information.</li>
+          <li>Opt out of follow-up calls, emails, or WhatsApp messages at any time.</li>
+          <li>Request deletion of your inquiry data from our records.</li>
+        </ul>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect changes in our practices or applicable legal requirements. Any updates will be posted on this page with an updated "Last Updated" date.
+        </p>
+
+        <h2>8. Grievance &amp; Contact Officer Details</h2>
+        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact our Grievance &amp; Support Desk:</p>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm text-slate-700 mt-3 space-y-1.5">
+          <p class="!mb-0"><strong>Entity Name:</strong> SALARIED LOAN</p>
+          <p class="!mb-0"><strong>Website:</strong> salariedloan.shop</p>
+          <p class="!mb-0"><strong>Registered Address:</strong> No. 2109, Ground Floor, Bansdhu Gupta Road, Karol Bagh, South, Delhi - 110005</p>
+          <p class="!mb-0"><strong>Phone:</strong> <a href="tel:+917669808439" class="text-brand-navy font-semibold hover:underline">+91 7669808439</a></p>
+          <p class="!mb-0"><strong>Email:</strong> <a href="mailto:rjpathan7037@gmail.com" class="text-brand-navy font-semibold hover:underline">rjpathan7037@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: TERMS & CONDITIONS ==================== -->
+    <section id="page-terms" class="page-section">
+      <div class="bg-slate-50 border-b border-slate-200 py-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Legal Documentation</span>
+          <h1 class="text-3xl font-extrabold text-brand-navy mt-1">Terms &amp; Conditions</h1>
+          <p class="text-sm text-slate-500 mt-2">
+            <strong>Effective Date:</strong> March 21, 2025 &nbsp;|&nbsp; <strong>Last Updated:</strong> December 18, 2026
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 legal-prose">
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+          By accessing or using <strong>salariedloan.shop</strong>, operated by <strong>SALARIED LOAN</strong>, you agree to comply with and be bound by these Terms &amp; Conditions and our Privacy Policy. If you do not agree with any provision herein, please refrain from using this website.
+        </p>
+
+        <h2>2. Nature &amp; Scope of Services</h2>
+        <p>
+          SALARIED LOAN provides independent loan consultancy, eligibility guidance, and documentation facilitation services tailored for salaried individuals. Final loan approval, sanction amounts, interest rates, processing fees, and repayment terms are determined solely by the respective lending institutions based on their internal credit policies and verification procedures.
+        </p>
+
+        <h2>3. Eligibility</h2>
+        <p>
+          You must be at least <strong>18 years of age</strong>, a resident of India, and legally competent to enter into binding contracts under the Indian Contract Act, 1872 to use this website and submit consultation inquiries.
+        </p>
+
+        <h2>4. User Obligations</h2>
+        <ul>
+          <li>You agree to provide accurate, current, and truthful information when submitting any inquiry form.</li>
+          <li>You agree not to use this website for any unlawful, fraudulent, or unauthorized purpose.</li>
+          <li>You agree not to attempt to disrupt, reverse-engineer, or compromise the security of this website.</li>
+        </ul>
+
+        <h2>5. Accuracy of Information</h2>
+        <p>
+          While we strive to keep all calculators, guides, and informational content on <strong>salariedloan.shop</strong> accurate and up to date, tools such as the EMI Calculator are strictly for indicative planning purposes. Actual loan figures may vary depending on lender policies and applicant credit profiles.
+        </p>
+
+        <h2>6. Intellectual Property</h2>
+        <p>
+          All content, branding, text, graphics, and layout designs featured on <strong>salariedloan.shop</strong> are the intellectual property of SALARIED LOAN and may not be reproduced, distributed, or used for commercial purposes without prior written consent.
+        </p>
+
+        <h2>7. Limitation of Liability</h2>
+        <p>
+          To the maximum extent permitted by applicable Indian law, SALARIED LOAN shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of this website, reliance on indicative calculators, or lending decisions made by third-party financial institutions.
+        </p>
+
+        <h2>8. Governing Law &amp; Jurisdiction</h2>
+        <p>
+          These Terms &amp; Conditions are governed by and construed in accordance with the laws of India. Any disputes arising out of or relating to the use of this website shall be subject to the exclusive jurisdiction of the competent courts in <strong>Delhi, India</strong>.
+        </p>
+
+        <h2>9. Contact Details</h2>
+        <p>For any questions regarding these Terms &amp; Conditions, please contact us:</p>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm text-slate-700 mt-3 space-y-1.5">
+          <p class="!mb-0"><strong>Entity Name:</strong> SALARIED LOAN</p>
+          <p class="!mb-0"><strong>Website:</strong> salariedloan.shop</p>
+          <p class="!mb-0"><strong>Registered Address:</strong> No. 2109, Ground Floor, Bansdhu Gupta Road, Karol Bagh, South, Delhi - 110005</p>
+          <p class="!mb-0"><strong>Phone:</strong> <a href="tel:+917669808439" class="text-brand-navy font-semibold hover:underline">+91 7669808439</a></p>
+          <p class="!mb-0"><strong>Email:</strong> <a href="mailto:rjpathan7037@gmail.com" class="text-brand-navy font-semibold hover:underline">rjpathan7037@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 6: CONTACT US ==================== -->
+    <section id="page-contact" class="page-section">
+      <!-- Header Banner -->
+      <div class="bg-brand-navy text-white py-14 lg:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Contact Us</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold mt-2">Get in Touch with Our Loan Advisors</h1>
+          <p class="text-slate-300 mt-3 max-w-2xl text-sm sm:text-base">
+            Have a question about eligibility, documents, or loan options? Reach out directly or fill out the consultation form below.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-18">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+          <!-- Left Column: Direct Contact Cards -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-navy text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="text-sm font-bold text-brand-navy">Office Address</h2>
+                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                  No. 2109, Ground Floor, Bansdhu Gupta Road, Karol Bagh, South, Delhi - 110005
+                </p>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-emerald text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="text-sm font-bold text-brand-navy">Phone Support</h2>
+                <p class="text-sm text-slate-600 mt-1">
+                  <a href="tel:+917669808439" class="font-semibold text-brand-navy hover:text-brand-emerald transition-colors">+91 7669808439</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-navy text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="text-sm font-bold text-brand-navy">Email Address</h2>
+                <p class="text-sm text-slate-600 mt-1">
+                  <a href="mailto:rjpathan7037@gmail.com" class="font-semibold text-brand-navy hover:text-brand-emerald transition-colors">rjpathan7037@gmail.com</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-brand-emerald text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="text-sm font-bold text-brand-navy">Working Hours</h2>
+                <p class="text-sm text-slate-600 mt-1">Monday &ndash; Saturday, 10:00 AM &ndash; 7:00 PM IST</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Loan Consultation Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-2xl border border-slate-200/90 shadow-lg shadow-slate-200/50 p-6 sm:p-8">
+              <h2 class="text-xl font-bold text-brand-navy mb-1">Request a Loan Consultation</h2>
+              <p class="text-sm text-slate-500 mb-6">Fill in your details below and our advisor will connect with you shortly.</p>
+
+              <!-- Success Banner -->
+              <div id="formSuccessBanner" class="hidden mb-6 p-4 rounded-xl bg-brand-emeraldLight border border-emerald-300 text-sm text-emerald-900">
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-brand-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <div>
+                    <p class="font-bold text-emerald-950">Consultation Request Received</p>
+                    <p class="mt-0.5 text-emerald-800">
+                      Thank you for contacting SALARIED LOAN. Our advisor will reach out to you during working hours (Mon–Sat, 10 AM – 7 PM IST). For immediate assistance, call <a href="tel:+917669808439" class="underline font-semibold">+91 7669808439</a>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Error Banner -->
+              <div id="formErrorBanner" class="hidden mb-5 p-3.5 rounded-xl bg-red-50 border border-red-200 text-sm text-red-700 font-medium"></div>
+
+              <form id="consultationForm" novalidate class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="fullName" class="block text-sm font-medium text-slate-700 mb-1.5">Full Name <span class="text-red-500">*</span></label>
+                    <input type="text" id="fullName" required placeholder="e.g. Rahul Sharma" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-navy focus:border-brand-navy" />
+                  </div>
+                  <div>
+                    <label for="phoneNumber" class="block text-sm font-medium text-slate-700 mb-1.5">Phone Number <span class="text-red-500">*</span></label>
+                    <input type="tel" id="phoneNumber" required placeholder="+91 98XXXXXXXX" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-navy focus:border-brand-navy" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="emailAddress" class="block text-sm font-medium text-slate-700 mb-1.5">Email Address <span class="text-red-500">*</span></label>
+                    <input type="email" id="emailAddress" required placeholder="name@example.com" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-navy focus:border-brand-navy" />
+                  </div>
+                  <div>
+                    <label for="monthlySalary" class="block text-sm font-medium text-slate-700 mb-1.5">Monthly Net Salary <span class="text-red-500">*</span></label>
+                    <select id="monthlySalary" required class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy focus:border-brand-navy">
+                      <option value="">Select salary range</option>
+                      <option value="15k-25k">₹15,000 – ₹25,000</option>
+                      <option value="25k-50k">₹25,000 – ₹50,000</option>
+                      <option value="50k-1L">₹50,000 – ₹1,00,000</option>
+                      <option value="1L+">Above ₹1,00,000</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="serviceNeeded" class="block text-sm font-medium text-slate-700 mb-1.5">Service Needed <span class="text-red-500">*</span></label>
+                  <select id="serviceNeeded" required class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy focus:border-brand-navy">
+                    <option value="">Select a service</option>
+                    <option value="Personal Loan Consultation">Personal Loan Consultation</option>
+                    <option value="Salary Advance / Emergency Loan">Salary Advance / Emergency Loan Guidance</option>
+                    <option value="Loan Balance Transfer">Loan Balance Transfer</option>
+                    <option value="Debt Consolidation">Debt Consolidation Planning</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Message / Requirement</label>
+                  <textarea id="message" rows="3" placeholder="Tell us your preferred loan amount or any specific question..." class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-navy focus:border-brand-navy"></textarea>
+                </div>
+
+                <div class="flex items-start gap-2.5 pt-1">
+                  <input type="checkbox" id="privacyConsent" required class="mt-1 h-4 w-4 rounded border-slate-300 text-brand-navy focus:ring-brand-navy" />
+                  <label for="privacyConsent" class="text-xs text-slate-600 leading-relaxed">
+                    I agree to the <a href="#privacy" class="text-brand-navy font-semibold underline nav-trigger" data-page="privacy">Privacy Policy</a> and <a href="#terms" class="text-brand-navy font-semibold underline nav-trigger" data-page="terms">Terms &amp; Conditions</a>, and authorize SALARIED LOAN to contact me regarding my inquiry.
+                  </label>
+                </div>
+
+                <button type="submit" class="w-full bg-brand-emerald hover:bg-brand-emeraldDark text-white font-semibold py-3.5 px-6 rounded-xl shadow-md shadow-emerald-600/20 transition-all text-sm sm:text-base cursor-pointer">
+                  Submit Consultation Request
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== PERSISTENT 4-COLUMN DARK NAVY FOOTER ==================== -->
+  <footer class="bg-brand-navyDark text-slate-300 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+
+        <!-- Col 1: Brand Info -->
+        <div class="space-y-4">
+          <a href="#home" class="inline-flex items-center gap-2.5 nav-trigger" data-page="home">
+            <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z" />
+                <path d="M9 12l2 2 4-4" stroke="#34D399" stroke-width="2.4" />
+              </svg>
+            </div>
+            <span class="font-display font-extrabold text-lg text-white tracking-tight">SALARIED LOAN</span>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Trusted loan consultation, eligibility guidance, and documentation support tailored for salaried professionals across India.
+          </p>
+          <p class="text-xs text-slate-400 font-medium">
+            Udyam Reg: <span class="text-slate-200">UDYAM-DL-08-0124577</span>
+          </p>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-emerald-400 transition-colors nav-trigger" data-page="home">Home</a></li>
+            <li><a href="#about" class="hover:text-emerald-400 transition-colors nav-trigger" data-page="about">About Us</a></li>
+            <li><a href="#services" class="hover:text-emerald-400 transition-colors nav-trigger" data-page="services">Services</a></li>
+            <li><a href="#contact" class="hover:text-emerald-400 transition-colors nav-trigger" data-page="contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Legal -->
+        <div>
+          <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Legal</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#privacy" class="hover:text-emerald-400 transition-colors nav-trigger" data-page="privacy">Privacy Policy</a></li>
+            <li><a href="#terms" class="hover:text-emerald-400 transition-colors nav-trigger" data-page="terms">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact Details -->
+        <div>
+          <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Contact Details</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="leading-relaxed">
+              No. 2109, Ground Floor, Bansdhu Gupta Road, Karol Bagh, South, Delhi - 110005
+            </li>
+            <li>
+              <a href="tel:+917669808439" class="text-slate-200 hover:text-emerald-400 transition-colors">+91 7669808439</a>
+            </li>
+            <li>
+              <a href="mailto:rjpathan7037@gmail.com" class="text-slate-200 hover:text-emerald-400 transition-colors">rjpathan7037@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>&copy; 2026 SALARIED LOAN (salariedloan.shop). All rights reserved.</p>
+        <p class="text-center md:text-right">
+          SALARIED LOAN provides independent loan consultancy and financial assistance services.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS: ROUTING, EMI CALCULATOR, FAQ, FORM ==================== -->
+  <script>
+    (function () {
+      const validPages = ['home', 'about', 'services', 'privacy', 'terms', 'contact'];
+      const pageTitles = {
+        home: 'SALARIED LOAN | Fast, Transparent Loan Solutions for Salaried Professionals',
+        about: 'About Us | SALARIED LOAN',
+        services: 'Services | SALARIED LOAN',
+        privacy: 'Privacy Policy | SALARIED LOAN',
+        terms: 'Terms & Conditions | SALARIED LOAN',
+        contact: 'Contact Us | SALARIED LOAN'
+      };
+
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      mobileMenuBtn.addEventListener('click', function () {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          menuIconOpen.classList.add('hidden');
+          menuIconClose.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          closeMobileMenu();
+        }
+      });
+
+      // Hash-based Multi-Page Routing
+      function showPage(pageName, shouldScroll) {
+        const target = validPages.includes(pageName) ? pageName : 'home';
+
+        validPages.forEach(function (name) {
+          const section = document.getElementById('page-' + name);
+          if (section) {
+            section.classList.toggle('active', name === target);
+          }
+        });
+
+        document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(function (link) {
+          link.classList.toggle('active', link.getAttribute('data-page') === target);
+        });
+
+        document.title = pageTitles[target] || pageTitles.home;
+        closeMobileMenu();
+
+        if (shouldScroll) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      function handleHashChange() {
+        const rawHash = (window.location.hash || '#home').replace('#', '').toLowerCase();
+        showPage(rawHash, true);
+      }
+
+      document.querySelectorAll('.nav-trigger').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          const targetPage = el.getAttribute('data-page');
+          if (targetPage && validPages.includes(targetPage)) {
+            e.preventDefault();
+            if (window.location.hash !== '#' + targetPage) {
+              window.location.hash = '#' + targetPage;
+            } else {
+              showPage(targetPage, true);
+            }
+          }
+        });
+      });
+
+      window.addEventListener('hashchange', handleHashChange);
+
+      // Live EMI Calculator
+      const emiAmount = document.getElementById('emiAmount');
+      const emiRate = document.getElementById('emiRate');
+      const emiTenure = document.getElementById('emiTenure');
+
+      const emiAmountDisplay = document.getElementById('emiAmountDisplay');
+      const emiRateDisplay = document.getElementById('emiRateDisplay');
+      const emiTenureDisplay = document.getElementById('emiTenureDisplay');
+
+      const emiMonthlyResult = document.getElementById('emiMonthlyResult');
+      const emiPrincipalResult = document.getElementById('emiPrincipalResult');
+      const emiInterestResult = document.getElementById('emiInterestResult');
+      const emiTotalResult = document.getElementById('emiTotalResult');
+
+      function formatINR(num) {
+        return '₹' + Math.round(num).toLocaleString('en-IN');
+      }
+
+      function calculateEMI() {
+        const P = parseFloat(emiAmount.value);
+        const annualRate = parseFloat(emiRate.value);
+        const N = parseInt(emiTenure.value, 10);
+
+        const r = annualRate / 12 / 100;
+        const emi = (P * r * Math.pow(1 + r, N)) / (Math.pow(1 + r, N) - 1);
+        const totalPayable = emi * N;
+        const totalInterest = totalPayable - P;
+
+        emiAmountDisplay.textContent = formatINR(P);
+        emiRateDisplay.textContent = annualRate.toFixed(1) + '%';
+        emiTenureDisplay.textContent = N + ' Months';
+
+        emiMonthlyResult.textContent = formatINR(emi);
+        emiPrincipalResult.textContent = formatINR(P);
+        emiInterestResult.textContent = formatINR(totalInterest);
+        emiTotalResult.textContent = formatINR(totalPayable);
+      }
+
+      if (emiAmount && emiRate && emiTenure) {
+        [emiAmount, emiRate, emiTenure].forEach(function (slider) {
+          slider.addEventListener('input', calculateEMI);
+        });
+        calculateEMI();
+      }
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-toggle').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const item = btn.closest('.faq-item');
+          const isOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item').forEach(function (other) {
+            other.classList.remove('open');
+          });
+          if (!isOpen) {
+            item.classList.add('open');
+          }
+        });
+      });
+
+      // Contact Consultation Form Validation
+      const consultationForm = document.getElementById('consultationForm');
+      const formSuccessBanner = document.getElementById('formSuccessBanner');
+      const formErrorBanner = document.getElementById('formErrorBanner');
+
+      if (consultationForm) {
+        consultationForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          formErrorBanner.classList.add('hidden');
+          formSuccessBanner.classList.add('hidden');
+
+          const fullName = document.getElementById('fullName').value.trim();
+          const phoneNumber = document.getElementById('phoneNumber').value.trim();
+          const emailAddress = document.getElementById('emailAddress').value.trim();
+          const monthlySalary = document.getElementById('monthlySalary').value;
+          const serviceNeeded = document.getElementById('serviceNeeded').value;
+          const consent = document.getElementById('privacyConsent').checked;
+
+          if (!fullName || !phoneNumber || !emailAddress || !monthlySalary || !serviceNeeded) {
+            formErrorBanner.textContent = 'Please fill in all required fields before submitting.';
+            formErrorBanner.classList.remove('hidden');
+            return;
+          }
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailAddress)) {
+            formErrorBanner.textContent = 'Please enter a valid email address.';
+            formErrorBanner.classList.remove('hidden');
+            return;
+          }
+
+          if (!consent) {
+            formErrorBanner.textContent = 'Please agree to the Privacy Policy and Terms & Conditions to proceed.';
+            formErrorBanner.classList.remove('hidden');
+            return;
+          }
+
+          formSuccessBanner.classList.remove('hidden');
+          consultationForm.reset();
+        });
+      }
+
+      // Initialize route on page load
+      window.addEventListener('DOMContentLoaded', function () {
+        const initialHash = (window.location.hash || '#home').replace('#', '').toLowerCase();
+        showPage(initialHash, false);
+      });
+    })();
+  </script>
+</body>
+</html>
